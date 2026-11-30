@@ -15,15 +15,17 @@ This repository contains the code to run and reproduce the experiments of the Fe
 Please cite as:
 
 ```bibtex
-@article{casella2026minifed2rc,
-  author = {Casella, Bruno and Fonio, Samuele and Sciandra, Lorenzo and Gallicchio, Claudio and Aldinucci, Marco and Polato, Mirko and Esposito, Roberto},
-  title        = {Fast Federated Time Series Classification using Rocket Kernels and Closed-form Classifiers},
-  journal      = {Data Mining and Knowledge Discovery},
-  volume       = {XX},
-  pages        = {xxx--yyy},
-  year         = {2026},
-  url          = {xxx.yyy},
-  doi          = {xxx.yyy},
+@article{casella26fed2rcplus,
+	title        = {Fast federated time series classification using rocket kernels and closed-form classifiers},
+	author       = {Casella, Bruno and Fonio, Samuele and Sciandra, Lorenzo and Gallicchio, Claudio and Aldinucci, Marco and Polato, Mirko and Esposito, Roberto},
+	year         = 2026,
+	journal      = {Data Mining and Knowledge Discovery},
+	volume       = 40,
+	number       = 6,
+	pages        = 122,
+	doi          = {10.1007/s10618-026-01282-z},
+	issn         = {1573-756X},
+	language     = {en}
 }
 
 @inproceedings{casella25fed2rc,
