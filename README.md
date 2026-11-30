@@ -4,13 +4,13 @@
 Bruno Casella, Samuele Fonio, Lorenzo Sciandra, Claudio Gallicchio, Marco Aldinucci, Mirko Polato and Roberto Esposito
 
 [![Conference](https://img.shields.io/badge/ECAI-2025-red)](https://ebooks.iospress.nl/doi/10.3233/FAIA251198)
-[![Conference](https://img.shields.io/badge/DAMI-2026-blue)](TODO)
+[![Conference](https://img.shields.io/badge/DAMI-2026-blue)](https://link.springer.com/article/10.1007/s10618-026-01282-z)
 
 </div>
 
 # Overview
 
-This repository contains the code to run and reproduce the experiments of the Fed2RC, Fed2RC<sup>+</sup> and MiniFed2RC algorithms and baselines.
+This repository contains the code to run and reproduce the experiments of the Fed2RC, Fed2RC<sup>+</sup>, and MiniFed2RC algorithms and baselines.
 
 Please cite as:
 
@@ -50,12 +50,12 @@ Time series classification is a pivotal task in modern machine learning, with wi
 
 ## Usage
 - Clone this repo.
-- Download and unzip the UCRArchive Time Series Classification dataset: [UCRArchive](https://www.cs.ucr.edu/%7Eeamonn/time_series_data_2018/), and place it in the same directory of the repository.
+- Download and unzip the UCRArchive Time Series Classification dataset: [UCRArchive](https://www.cs.ucr.edu/%7Eeamonn/time_series_data_2018/), and place it in the same directory as the repository.
 - Install the requirements. 
-- Run experiments (Fed2RC and baselines) with the [fluke](https://makgyver.github.io/fluke/first_run.html) framework for FL. If you want to run Fed2RC experiments without fluke, please see `code/fed2rc_no_fluke.py`.
+- Run experiments (Fed2RC and baselines) with the [fluke](https://makgyver.github.io/fluke/first_run.html) framework for FL. If you want to run Fed2RC experiments without Fluke, please see `code/fed2rc_no_fluke.py`.
 
 ## Results
-The results directory reports the accuracy and F1-score metrics for all datasets of the UCR Archive. Results are reported for both Fed2RC and baselines and expressed in terms of accuracy and f1-score. For Fed2RC, are reported also additional results on communication costs.
+The results directory reports the accuracy and F1-score metrics for all datasets of the UCR Archive. Results are reported for both Fed2RC and baselines and expressed in terms of accuracy and F1-score. For Fed2RC, additional results on communication costs are also reported.
 
 
 ## Contributors
